@@ -8,6 +8,15 @@ I bring more than 20 years of manufacturing and operations experience into IT, i
 
 ## Featured work
 
+### [IT Support Portfolio](https://steve-g-git.github.io/A-Lab/)
+
+A portfolio site containing two browser-based JavaScript tools:
+
+- **IT Support Lab Terminal:** A command-driven study tool covering hardware, networking, operating systems, and security fundamentals
+- **Network Troubleshooter:** Scenario-based diagnostics covering APIPA, DHCP, WAN connectivity, broadcast storms, and MAC filtering
+
+[Source repository](https://github.com/Steve-G-Git/A-Lab)
+
 ### [OSI Explorer](https://steve-g-git.github.io/osi-explorer/)
 
 An interactive React application that presents the OSI model as a connected system of protocols, devices, addressing methods, commands, and troubleshooting concepts.
@@ -21,18 +30,13 @@ An interactive React application that presents the OSI model as a connected syst
 
 [Source repository](https://github.com/Steve-G-Git/osi-explorer)
 
-### [IT Support Portfolio](https://steve-g-git.github.io/A-Lab/)
-
-A portfolio site containing two browser-based JavaScript tools:
-
-- **IT Support Lab Terminal:** A command-driven study tool covering hardware, networking, operating systems, and security fundamentals
-- **Network Troubleshooter:** Scenario-based diagnostics covering APIPA, DHCP, WAN connectivity, broadcast storms, and MAC filtering
-
-[Source repository](https://github.com/Steve-G-Git/A-Lab)
-
 ### [Neptune 4 Plus MCU Recovery](https://github.com/Steve-G-Git/neptune-4-mcu-recovery)
 
 A documented real-world firmware recovery that demonstrates CH340 serial-device identification, COM-port isolation, UART troubleshooting, layered fault isolation, root-cause analysis, and technical documentation.
+
+### [Spotify Chaos](https://github.com/Steve-G-Git/Spotify-Chaos)
+
+A Python CLI that builds and verifies a daily Spotify mix. I used PowerShell and Windows Task Scheduler logs to explain an early trigger and verify that the later run published all 90 tracks. The repo includes an account-free demo and recovery tests.
 
 ## Technical focus
 
